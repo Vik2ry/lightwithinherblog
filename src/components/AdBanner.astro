@@ -1,0 +1,30 @@
+---
+export interface Props {
+  slot: string;
+  format?: string;
+  responsive?: boolean;
+}
+
+const { slot, format = "auto", responsive = true } = Astro.props;
+---
+
+<div class="ad-container my-8 text-center">
+  <p class="text-xs text-gray-500 mb-2">Advertisement</p>
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-YOUR-ADSENSE-ID"
+       data-ad-slot={slot}
+       data-ad-format={format}
+       data-full-width-responsive={responsive.toString()}></ins>
+</div>
+
+<script>
+  (window.adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+<style>
+  .ad-container {
+    max-width: 100%;
+    overflow: hidden;
+  }
+</style>

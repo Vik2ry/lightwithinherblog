@@ -1,0 +1,144 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Gallery - Light Within Her" description="See Deborah Funmilayo Emmanuel in action - speaking, mentoring, and creating safe spaces for healing.">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-purple-600 to-pink-600 text-white py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h1 class="font-serif text-4xl md:text-5xl font-bold mb-4">
+          Gallery
+        </h1>
+        <p class="text-xl text-purple-100">
+          Moments of healing, growth, and transformation
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Image 1 -->
+          <div class="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <img 
+              src="/images/deborah-hero.jpg" 
+              alt="Deborah Funmilayo Emmanuel - Professional Portrait" 
+              class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+              <div class="absolute bottom-4 left-4 text-white">
+                <h3 class="font-semibold">Professional Portrait</h3>
+                <p class="text-sm text-gray-200">Ready to serve and inspire</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 2 -->
+          <div class="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <img 
+              src="/images/deborah-speaking.jpg" 
+              alt="Deborah speaking at a conference" 
+              class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+              <div class="absolute bottom-4 left-4 text-white">
+                <h3 class="font-semibold">Speaking Engagement</h3>
+                <p class="text-sm text-gray-200">Sharing hope and healing</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 3 -->
+          <div class="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <img 
+              src="/images/deborah-about.jpg" 
+              alt="Deborah in a relaxed setting" 
+              class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+              <div class="absolute bottom-4 left-4 text-white">
+                <h3 class="font-semibold">Authentic Moments</h3>
+                <p class="text-sm text-gray-200">Being real and relatable</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 4 -->
+          <div class="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <img 
+              src="/images/deborah-profile.jpg" 
+              alt="Deborah with artistic background" 
+              class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+              <div class="absolute bottom-4 left-4 text-white">
+                <h3 class="font-semibold">Creative Expression</h3>
+                <p class="text-sm text-gray-200">Art meets healing</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 5 -->
+          <div class="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <img 
+              src="/images/deborah-casual.jpg" 
+              alt="Deborah in colorful African attire" 
+              class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+              <div class="absolute bottom-4 left-4 text-white">
+                <h3 class="font-semibold">Cultural Pride</h3>
+                <p class="text-sm text-gray-200">Embracing heritage and identity</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image 6 -->
+          <div class="group relative overflow-hidden rounded-lg shadow-lg hover:shadow-xl transition-shadow">
+            <img 
+              src="/images/deborah-bw.jpg" 
+              alt="Deborah in black and white portrait" 
+              class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+              <div class="absolute bottom-4 left-4 text-white">
+                <h3 class="font-semibold">Timeless Beauty</h3>
+                <p class="text-sm text-gray-200">Strength in simplicity</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-purple-600 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">
+          Ready to Begin Your Journey?
+        </h2>
+        <p class="text-xl text-purple-100 mb-8">
+          Let's connect and explore how I can support you in your healing and growth.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/contact" class="bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+            Get in Touch
+          </a>
+          <a href="/blog" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-600 transition-colors">
+            Read My Blog
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</Layout>

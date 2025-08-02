@@ -1,0 +1,33 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Privacy Policy - Light Within Her">
+  <Header />
+  
+  <main class="py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="font-serif text-4xl font-bold text-gray-900 mb-8">Privacy Policy</h1>
+      
+      <div class="prose prose-lg max-w-none">
+        <p><strong>Last updated:</strong> {new Date().toLocaleDateString()}</p>
+        
+        <h2>Information We Collect</h2>
+        <p>We collect information you provide directly to us, such as when you subscribe to our newsletter, contact us, or interact with our content.</p>
+        
+        <h2>How We Use Your Information</h2>
+        <p>We use the information we collect to provide, maintain, and improve our services, send you newsletters and updates, and respond to your inquiries.</p>
+        
+        <h2>Google AdSense</h2>
+        <p>We use Google AdSense to display advertisements. Google may use cookies to serve ads based on your visits to this site and other sites on the Internet.</p>
+        
+        <h2>Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at hello@lightwithinher.com</p>
+      </div>
+    </div>
+  </main>
+  
+  <Footer />
+</Layout>

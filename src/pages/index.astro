@@ -1,0 +1,312 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import BlogCard from '../components/BlogCard.astro';
+import AdBanner from '../components/AdBanner.astro';
+
+// Sample blog posts - in production, these would come from Sanity CMS
+const recentPosts = [
+  {
+    title: "Finding Your Light in Dark Seasons",
+    excerpt: "Life has seasons, and sometimes we find ourselves in the darkest ones. But even in darkness, there's always a light within us waiting to shine. Let's explore how faith can guide us through...",
+    slug: "finding-your-light-in-dark-seasons",
+    publishedAt: "2024-01-15",
+    category: "Faith",
+    image: "/placeholder.svg?height=300&width=400"
+  },
+  {
+    title: "Healing from Past Trauma: A Faith-Based Approach",
+    excerpt: "Trauma can leave deep wounds, but healing is possible. Through faith, therapy, and community support, we can find wholeness again. Here's how to start your healing journey...",
+    slug: "healing-from-past-trauma",
+    publishedAt: "2024-01-10",
+    category: "Healing",
+    image: "/placeholder.svg?height=300&width=400"
+  },
+  {
+    title: "Discovering Your God-Given Purpose",
+    excerpt: "Every woman has a unique purpose designed by God. Sometimes it takes time to discover what that is. Let's explore practical steps to uncover your calling and walk in purpose...",
+    slug: "discovering-your-god-given-purpose",
+    publishedAt: "2024-01-05",
+    category: "Purpose",
+    image: "/placeholder.svg?height=300&width=400"
+  }
+];
+---
+
+<Layout title="Light Within Her - Faith, Healing & Purpose">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-purple-600 via-purple-700 to-pink-600 text-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <h1 class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+              Welcome to <span class="text-yellow-300">Light Within Her</span>
+            </h1>
+            <p class="text-xl mb-6 text-purple-100">
+              A safe space for Christian women ready to heal, grow, and walk in purpose.
+            </p>
+            <p class="text-lg mb-6 text-purple-100">
+              I'm <strong>Deborah Funmilayo Emmanuel</strong> — a faith-based personal growth mentor and mental wellness advocate.
+            </p>
+            <p class="text-lg mb-8 text-purple-100">
+              Here, you'll find gentle truth, practical healing tools, and encouragement to help you deepen your faith, build emotional clarity, and live confidently as the woman God created you to be.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="/blog" class="bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors text-center">
+                Start Your Journey
+              </a>
+              <a href="/about" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-purple-600 transition-colors text-center">
+                Meet Deborah
+              </a>
+            </div>
+          </div>
+          <div class="relative">
+            <div class="aspect-square bg-white/10 rounded-full flex items-center justify-center backdrop-blur-sm p-4">
+              <img 
+                src="/images/deborah-hero.jpg" 
+                alt="Deborah Funmilayo Emmanuel" 
+                class="w-80 h-80 rounded-full object-cover border-4 border-white/20 shadow-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- You're Not Here By Accident Section -->
+    <section class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+          You're Not Here By Accident
+        </h2>
+        <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+          Whether you're feeling emotionally drained, spiritually disconnected, or unsure of your identity — this is a space for you.
+        </p>
+        
+        <div class="bg-purple-50 rounded-lg p-8 mb-12">
+          <h3 class="font-serif text-2xl font-semibold text-gray-900 mb-6">
+            I created Light Within Her to help women like you:
+          </h3>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="text-center">
+              <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                </svg>
+              </div>
+              <h4 class="font-semibold text-lg text-gray-900 mb-2">Heal emotional wounds</h4>
+              <p class="text-gray-600">through faith</p>
+            </div>
+            
+            <div class="text-center">
+              <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                </svg>
+              </div>
+              <h4 class="font-semibold text-lg text-gray-900 mb-2">Rebuild self-worth</h4>
+              <p class="text-gray-600">rooted in God's truth</p>
+            </div>
+            
+            <div class="text-center">
+              <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                </svg>
+              </div>
+              <h4 class="font-semibold text-lg text-gray-900 mb-2">Grow in clarity</h4>
+              <p class="text-gray-600">purpose, and peace</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who This Blog is For Section -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Who This Blog is For
+          </h2>
+          <p class="text-xl text-gray-600">
+            If you see yourself in any of these, you're in the right place
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-white rounded-lg p-6 shadow-md text-center">
+            <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg text-gray-900 mb-3">
+              Christian women navigating emotional pain
+            </h3>
+            <p class="text-gray-600">
+              Dealing with insecurity, burnout, or feeling overwhelmed by life's challenges
+            </p>
+          </div>
+          
+          <div class="bg-white rounded-lg p-6 shadow-md text-center">
+            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg text-gray-900 mb-3">
+              Women seeking practical growth
+            </h3>
+            <p class="text-gray-600">
+              Looking for real ways to grow spiritually and mentally, not just surface-level advice
+            </p>
+          </div>
+          
+          <div class="bg-white rounded-lg p-6 shadow-md text-center">
+            <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg text-gray-900 mb-3">
+              Anyone tired of performing
+            </h3>
+            <p class="text-gray-600">
+              Ready to stop pretending everything is fine and heal from within
+            </p>
+          </div>
+        </div>
+        
+        <div class="text-center mt-12">
+          <div class="bg-purple-600 text-white rounded-lg p-8 max-w-2xl mx-auto">
+            <h3 class="font-serif text-2xl font-semibold mb-4">
+              Ready to Stop Just Surviving?
+            </h3>
+            <p class="text-purple-100 mb-6">
+              It's time to move from surviving to thriving. Let's discover the light within you together.
+            </p>
+            <a href="/blog" class="bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-block">
+              Start Reading
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <AdBanner slot="1234567890" />
+
+    <!-- About Section -->
+    <section class="py-16 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            About Deborah Funmilayo Emmanuel
+          </h2>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Faith-based personal growth mentor, certified life coach, and mental wellness advocate passionate about helping Christian women heal and rise.
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="text-center">
+            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-semibold mb-2">Emotional Healing</h3>
+            <p class="text-gray-600">Creating safe spaces for trauma recovery and emotional wellness through faith-based approaches.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-semibold mb-2">Spiritual Alignment</h3>
+            <p class="text-gray-600">Helping women align with their spiritual purpose and deepen their relationship with God.</p>
+          </div>
+          
+          <div class="text-center">
+            <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+              <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+            </div>
+            <h3 class="font-serif text-xl font-semibold mb-2">Personal Transformation</h3>
+            <p class="text-gray-600">Guiding women toward wholeness, self-worth, and purposeful living through mentorship and coaching.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recent Posts -->
+    <section class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="font-serif text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Latest from the Blog
+          </h2>
+          <p class="text-xl text-gray-600">
+            Insights on faith, healing, and purposeful living
+          </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {recentPosts.map((post) => (
+            <BlogCard {...post} />
+          ))}
+        </div>
+        
+        <div class="text-center mt-12">
+          <a href="/blog" class="bg-purple-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-purple-700 transition-colors">
+            View All Posts
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ad Banner -->
+    <AdBanner slot="0987654321" />
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-purple-600 text-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="font-serif text-3xl md:text-4xl font-bold mb-4">
+          Join the Light Within Her Community
+        </h2>
+        <p class="text-xl mb-8 text-purple-100">
+          Get weekly inspiration, healing resources, and faith-based guidance delivered to your inbox.
+        </p>
+        
+        <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+          <input 
+            type="email" 
+            placeholder="Enter your email address" 
+            class="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-yellow-300"
+            required
+          />
+          <button 
+            type="submit" 
+            class="bg-yellow-400 text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition-colors"
+          >
+            Subscribe
+          </button>
+        </form>
+        
+        <p class="text-sm text-purple-200 mt-4">
+          No spam, ever. Unsubscribe at any time.
+        </p>
+      </div>
+    </section>
+  </main>
+  
+  <Footer />
+</Layout>

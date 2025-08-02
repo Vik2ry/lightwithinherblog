@@ -1,0 +1,223 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import AdBanner from '../../components/AdBanner.astro';
+
+// Sample blog post data - in production, this would come from Sanity CMS
+const { slug } = Astro.params;
+
+const post = {
+  title: "Finding Your Light in Dark Seasons",
+  content: `
+    <p>Life has seasons, and sometimes we find ourselves in the darkest ones. Whether you're facing loss, disappointment, health challenges, or simply feeling lost, know that you're not alone in this journey.</p>
+    
+    <h2>The Reality of Dark Seasons</h2>
+    <p>Dark seasons are inevitable parts of life. Even Jesus experienced them - remember His time in the wilderness, His agony in the garden, and His cry on the cross. If the Son of God experienced darkness, we shouldn't be surprised when we do too.</p>
+    
+    <blockquote>
+      "Even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me; your rod and your staff, they comfort me." - Psalm 23:4
+    </blockquote>
+    
+    <h2>Finding Light in the Darkness</h2>
+    <p>The beautiful truth is that even in our darkest moments, there's always light available to us. This light comes from:</p>
+    
+    <ul>
+      <li><strong>God's presence:</strong> He never leaves us or forsakes us</li>
+      <li><strong>His Word:</strong> Scripture is a lamp to our feet and a light to our path</li>
+      <li><strong>Community:</strong> Other believers who can carry us when we can't carry ourselves</li>
+      <li><strong>Hope:</strong> The promise that this too shall pass</li>
+    </ul>
+    
+    <h2>Practical Steps for Dark Seasons</h2>
+    <p>Here are some practical ways to navigate through difficult times:</p>
+    
+    <ol>
+      <li><strong>Stay connected to God through prayer</strong> - Even if it's just crying out to Him</li>
+      <li><strong>Read His Word daily</strong> - Start with Psalms if you're struggling</li>
+      <li><strong>Reach out for support</strong> - Don't isolate yourself</li>
+      <li><strong>Practice gratitude</strong> - Look for small blessings each day</li>
+      <li><strong>Take care of your body</strong> - Rest, eat well, move when you can</li>
+    </ol>
+    
+    <h2>Remember: This is Temporary</h2>
+    <p>Dark seasons are temporary. They serve a purpose in our lives - they teach us, strengthen us, and prepare us for what's ahead. Trust that God is working even when you can't see it.</p>
+    
+    <p>You have a light within you that cannot be extinguished. It may feel dim right now, but it's still there. Let's fan that flame together.</p>
+  `,
+  publishedAt: "2024-01-15",
+  category: "Faith",
+  image: "/placeholder.svg?height=400&width=800",
+  readTime: "5 min read"
+};
+
+const relatedPosts = [
+  {
+    title: "Healing from Past Trauma: A Faith-Based Approach",
+    slug: "healing-from-past-trauma",
+    category: "Healing"
+  },
+  {
+    title: "Discovering Your God-Given Purpose",
+    slug: "discovering-your-god-given-purpose",
+    category: "Purpose"
+  }
+];
+---
+
+<Layout title={`${post.title} - Light Within Her`} description="Life has seasons, and sometimes we find ourselves in the darkest ones. Learn how faith can guide you through difficult times.">
+  <Header />
+  
+  <main>
+    <!-- Article Header -->
+    <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <header class="mb-8">
+        <div class="flex items-center space-x-4 mb-4">
+          <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-medium">
+            {post.category}
+          </span>
+          <time class="text-gray-500">{new Date(post.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+          <span class="text-gray-500">•</span>
+          <span class="text-gray-500">{post.readTime}</span>
+        </div>
+        
+        <h1 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+          {post.title}
+        </h1>
+        
+        <div class="flex items-center space-x-4 mb-8">
+          <img 
+            src="/placeholder.svg?height=60&width=60" 
+            alt="Deborah Emmanuel" 
+            class="w-12 h-12 rounded-full"
+          />
+          <div>
+            <p class="font-semibold text-gray-900">Deborah Emmanuel</p>
+            <p class="text-gray-600 text-sm">Faith-based mentor & life coach</p>
+          </div>
+        </div>
+        
+        <div class="aspect-video bg-gray-200 rounded-lg overflow-hidden mb-8">
+          <img 
+            src={post.image || "/placeholder.svg"} 
+            alt={post.title} 
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </header>
+
+      <!-- Ad Banner -->
+      <AdBanner slot="3333333333" />
+
+      <!-- Article Content -->
+      <div class="prose prose-lg max-w-none">
+        <div set:html={post.content} />
+      </div>
+
+      <!-- Ad Banner -->
+      <AdBanner slot="4444444444" />
+
+      <!-- Author Bio -->
+      <section class="bg-gray-50 rounded-lg p-8 my-12">
+        <div class="flex items-start space-x-6">
+          <img 
+            src="/images/deborah-profile.jpg" 
+            alt="Deborah Funmilayo Emmanuel" 
+            class="w-20 h-20 rounded-full flex-shrink-0"
+          />
+          <div>
+            <h3 class="font-serif text-xl font-semibold mb-2">About Deborah Funmilayo Emmanuel</h3>
+            <p class="text-gray-600 mb-4">
+              Deborah Funmilayo Emmanuel is a faith-based personal growth mentor, certified life coach, and mental wellness advocate passionate about helping Christian women heal and rise. She creates safe spaces for emotional healing, spiritual alignment, and personal transformation, helping women live confidently as the women God created them to be.
+            </p>
+            <div class="flex space-x-4">
+              <a href="#" class="text-purple-600 hover:text-purple-700">Follow on Instagram</a>
+              <a href="#" class="text-purple-600 hover:text-purple-700">Connect on LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related Posts -->
+      <section class="my-12">
+        <h3 class="font-serif text-2xl font-semibold mb-6">Related Posts</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {relatedPosts.map((relatedPost) => (
+            <a href={`/blog/${relatedPost.slug}`} class="block bg-white border rounded-lg p-6 hover:shadow-md transition-shadow">
+              <span class="text-sm text-purple-600 font-medium">{relatedPost.category}</span>
+              <h4 class="font-serif text-lg font-semibold mt-2 hover:text-purple-600 transition-colors">
+                {relatedPost.title}
+              </h4>
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <!-- Newsletter Signup -->
+      <section class="bg-purple-600 text-white rounded-lg p-8 text-center my-12">
+        <h3 class="font-serif text-2xl font-semibold mb-4">
+          Get Weekly Inspiration
+        </h3>
+        <p class="mb-6 text-purple-100">
+          Join thousands of women on their journey of faith, healing, and purpose.
+        </p>
+        <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+          <input 
+            type="email" 
+            placeholder="Enter your email" 
+            class="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-yellow-300"
+          />
+          <button class="bg-yellow-400 text-purple-600 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition-colors">
+            Subscribe
+          </button>
+        </form>
+      </section>
+    </article>
+  </main>
+  
+  <Footer />
+</Layout>
+
+<style>
+  .prose {
+    color: #374151;
+    line-height: 1.75;
+  }
+  
+  .prose h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    color: #111827;
+  }
+  
+  .prose p {
+    margin-bottom: 1.25rem;
+  }
+  
+  .prose ul, .prose ol {
+    margin-bottom: 1.25rem;
+    padding-left: 1.5rem;
+  }
+  
+  .prose li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .prose blockquote {
+    border-left: 4px solid #7c3aed;
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    font-style: italic;
+    background: #f8fafc;
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+  
+  .prose strong {
+    font-weight: 600;
+    color: #111827;
+  }
+</style>
