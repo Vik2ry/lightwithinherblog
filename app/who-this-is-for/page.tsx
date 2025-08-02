@@ -1,6 +1,6 @@
 import Header from "@/components/Header"
 import Footer from "@/components/Footer"
-import AdBanner from "@/components/AdBanner"
+// import AdBanner from "@/components/AdBanner"
 import Link from "next/link"
 
 export const metadata = {
