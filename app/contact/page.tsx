@@ -1,9 +1,10 @@
 import Link from "next/link"
-import { Header } from "@/components/Header"
+import Header from "@/components/Header"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Button } from "@/components/ui/button"
 import { Mail, Phone, MapPin, Linkedin } from "lucide-react"
+import Footer from "@/components/Footer"
 
 export default function ContactPage() {
   return (

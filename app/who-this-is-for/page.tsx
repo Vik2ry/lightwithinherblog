@@ -87,7 +87,7 @@ export default function WhoThisIsForPage() {
             </div>
 
             {/* Ad Banner */}
-            <AdBanner slot="7777777777" />
+            {/* <AdBanner slot="7777777777" /> */}
 
             {/* Who This Blog Is For */}
             <div className="mb-16">
